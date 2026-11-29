@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Our Courses | Haidar Digital Skills</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="cp-header">
+
+    <div class="cp-logo">
+        HAIDAR<span>TECH</span>
+    </div>
+
+    <button class="cp-menu-btn"
+    onclick="toggleCoursesMenu()">☰</button>
+
+    <nav class="cp-nav" id="cpNav">
+
+        <a href="index.html">Home</a>
+
+        <a href="courses.html" class="active">
+            Courses
+        </a>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html">Contact</a>
+
+        <a href="login.html">Login</a>
+
+        <a href="register.html"
+        class="cp-register">Join Now</a>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="cp-hero">
+
+    <div>
+
+        <span class="cp-label">
+            LEARN • CREATE • GROW
+        </span>
+
+        <h1>
+            Explore Our Professional Courses
+        </h1>
+
+        <p>
+            Learn practical digital skills, master
+            artificial intelligence and build your
+            future with Haidar Digital Skills.
+        </p>
+
+        <a href="#allCourses" class="cp-button">
+            Explore Courses
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH SECTION -->
+
+<section class="cp-search">
+
+    <h2>Find Your Perfect Course</h2>
+
+    <input
+    type="text"
+    id="courseSearch"
+    placeholder="Search courses..."
+    onkeyup="filterCourses()">
+
+</section>
+
+
+<!-- COURSE CATEGORIES -->
+
+<section class="cp-categories">
+
+    <button onclick="filterCategory('all')">
+        All Courses
+    </button>
+
+    <button onclick="filterCategory('ai')">
+        AI Creative
+    </button>
+
+    <button onclick="filterCategory('marketing')">
+        Digital Marketing
+    </button>
+
+    <button onclick="filterCategory('design')">
+        Graphic Design
+    </button>
+
+    <button onclick="filterCategory('video')">
+        Video Editing
+    </button>
+
+</section>
+
+
+<!-- ALL COURSES -->
+
+<section class="cp-courses" id="allCourses">
+
+    <div class="cp-heading">
+
+        <h2>Our Available Courses</h2>
+
+        <p>
+            Choose a course and start learning today.
+        </p>
+
+    </div>
+
+
+    <div class="cp-grid">
+
+
+        <!-- COURSE 1 -->
+
+        <div class="cp-card" data-category="ai">
+
+            <div class="cp-image">
+                🤖
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">AI CREATIVE</span>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Learn how to use AI tools to create
+                    amazing digital content.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=ai"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE 2 -->
+
+        <div class="cp-card" data-category="marketing">
+
+            <div class="cp-image">
+                📱
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">MARKETING</span>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    Learn social media marketing,
+                    advertising and online business.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=marketing"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE 3 -->
+
+        <div class="cp-card" data-category="design">
+
+            <div class="cp-image">
+                🎨
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">DESIGN</span>
+
+                <h3>Graphic Design</h3>
+
+                <p>
+                    Learn professional graphic design,
+                    flyers, posters and branding.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=design"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE 4 -->
+
+        <div class="cp-card" data-category="video">
+
+            <div class="cp-image">
+                🎬
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">VIDEO EDITING</span>
+
+                <h3>Video Editing</h3>
+
+                <p>
+                    Master video editing for YouTube,
+                    TikTok, Facebook and Instagram.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=video"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE 5 -->
+
+        <div class="cp-card" data-category="ai">
+
+            <div class="cp-image">
+                🧠
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">AI CREATIVE</span>
+
+                <h3>AI Image Generation</h3>
+
+                <p>
+                    Learn to create realistic images,
+                    portraits and creative designs with AI.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=image"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE 6 -->
+
+        <div class="cp-card" data-category="marketing">
+
+            <div class="cp-image">
+                💻
+            </div>
+
+            <div class="cp-content">
+
+                <span class="cp-tag">BUSINESS</span>
+
+                <h3>Online Business</h3>
+
+                <p>
+                    Discover how to build and grow
+                    your online business.
+                </p>
+
+                <div class="cp-info">
+                    <span>📚 Beginner</span>
+                    <span>🎓 Online</span>
+                </div>
+
+                <a href="course.html?course=business"
+                class="cp-enroll">
+                    View Course
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p id="noCourses" hidden>
+        No matching courses found.
+    </p>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="cp-cta">
+
+    <h2>Ready to Build Your Future?</h2>
+
+    <p>
+        Start learning practical digital skills
+        and transform your knowledge into opportunities.
+    </p>
+
+    <a href="register.html" class="cp-button">
+        Register Now
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="cp-footer">
+
+    <h3>HAIDAR DIGITAL SKILLS</h3>
+
+    <p>Learn. Create. Grow.</p>
+
+    <p>
+        © <span id="cpYear"></span>
+        Haidar Digital Skills.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
